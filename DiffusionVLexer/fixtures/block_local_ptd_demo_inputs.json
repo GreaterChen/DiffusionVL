@@ -1,0 +1,112 @@
+[
+  {
+    "example_id": "demo_normal",
+    "report_text": "No focal airspace opacity. No pleural effusion or pneumothorax.",
+    "spans": [
+      {
+        "semantic_span_id": "demo_normal:s1",
+        "text": "No focal airspace opacity",
+        "char_start": 0,
+        "char_end": 25,
+        "span_type": "negated_finding",
+        "exposure_weight": 1.0
+      },
+      {
+        "semantic_span_id": "demo_normal:s2",
+        "text": "No pleural effusion",
+        "char_start": 27,
+        "char_end": 46,
+        "span_type": "negated_finding",
+        "exposure_weight": 1.0
+      },
+      {
+        "semantic_span_id": "demo_normal:s3",
+        "text": "pneumothorax",
+        "char_start": 50,
+        "char_end": 62,
+        "span_type": "negated_finding",
+        "exposure_weight": 1.0
+      }
+    ]
+  },
+  {
+    "example_id": "demo_effusion",
+    "report_text": "Small bilateral pleural effusions are present with mild bibasilar atelectasis.",
+    "spans": [
+      {
+        "semantic_span_id": "demo_effusion:s1",
+        "text": "Small bilateral pleural effusions",
+        "char_start": 0,
+        "char_end": 33,
+        "span_type": "finding",
+        "exposure_weight": 1.0
+      },
+      {
+        "semantic_span_id": "demo_effusion:s2",
+        "text": "mild bibasilar atelectasis",
+        "char_start": 51,
+        "char_end": 77,
+        "span_type": "finding",
+        "exposure_weight": 1.0
+      }
+    ]
+  },
+  {
+    "example_id": "demo_pneumothorax",
+    "report_text": "A small left apical pneumothorax is unchanged.",
+    "spans": [
+      {
+        "semantic_span_id": "demo_pneumothorax:s1",
+        "text": "small left apical pneumothorax",
+        "char_start": 2,
+        "char_end": 32,
+        "span_type": "finding_laterality",
+        "exposure_weight": 1.4
+      }
+    ]
+  },
+  {
+    "example_id": "demo_edema",
+    "report_text": "Moderate pulmonary edema is present with enlarged cardiac silhouette.",
+    "spans": [
+      {
+        "semantic_span_id": "demo_edema:s1",
+        "text": "Moderate pulmonary edema",
+        "char_start": 0,
+        "char_end": 24,
+        "span_type": "finding_severity",
+        "exposure_weight": 1.5
+      },
+      {
+        "semantic_span_id": "demo_edema:s2",
+        "text": "enlarged cardiac silhouette",
+        "char_start": 41,
+        "char_end": 68,
+        "span_type": "finding",
+        "exposure_weight": 1.0
+      }
+    ]
+  },
+  {
+    "example_id": "demo_device_cross_block",
+    "report_text": "Right IJ central venous catheter tip projects over the lower SVC without pneumothorax.",
+    "spans": [
+      {
+        "semantic_span_id": "demo_device_cross_block:s1",
+        "text": "catheter tip projects over the lower SVC",
+        "char_start": 24,
+        "char_end": 64,
+        "span_type": "device_position",
+        "exposure_weight": 1.6
+      },
+      {
+        "semantic_span_id": "demo_device_cross_block:s2",
+        "text": "without pneumothorax",
+        "char_start": 65,
+        "char_end": 85,
+        "span_type": "negated_finding",
+        "exposure_weight": 1.0
+      }
+    ]
+  }
+]
